@@ -1,0 +1,6 @@
+{
+  "name": "LedgerSlip — Automated Billing, Stripe Payouts & Department Reporting",
+  "description": "Automated utility and rental billing, Stripe payment & department payout orchestration, live WebSocket transaction reporting, and printable receipt slips.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
